@@ -1,10 +1,12 @@
-{
+﻿{
   "schemaVersion": 1,
   "id": "bedrockminer",
-  "version": "2.2",
+  "version": "${version}",
   "name": "BedrockMiner",
-  "description": "",
-  "authors": ["rockerle"],
+  "description": "Fast, TNT-less, Haste II-free client mod for breaking Bedrock.",
+  "authors": [
+    "rockerle"
+  ],
   "contact": {},
   "license": "MIT",
   "icon": "assets/BedrockMiner/icon.png",
@@ -14,15 +16,16 @@
       "bedrockminer.bm.client.BmClient"
     ],
     "main": [
+      "bedrockminer.bm.Bm"
     ]
   },
   "mixins": [
     "BedrockMiner.mixins.json"
   ],
   "depends": {
-    "fabricloader": ">=0.15.11",
-    "fabric": "*",
-    "minecraft": "1.21",
+    "fabricloader": ">=0.16.10",
+    "fabric-api": "*",
+    "minecraft": ">=1.21 <=1.21.1",
     "java": ">=21"
   }
 }
